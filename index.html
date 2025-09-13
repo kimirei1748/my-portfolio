@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Code Sage | Portfolio</title>
+  <style>
+    /* General Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background: url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center center fixed;
+      background-size: cover;
+    }
+
+    /* Header */
+    header {
+      background: url('https://images.unsplash.com/photo-1504384308090-c894fdcc538d') no-repeat center center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 100px 20px;
+      position: relative;
+    }
+    header::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.6);
+    }
+    header h1, header p {
+      position: relative;
+      z-index: 1;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 3.5rem;
+    }
+    header p {
+      font-size: 1.3rem;
+      margin-top: 15px;
+    }
+
+    /* Navigation */
+    nav {
+      background: #222;
+      padding: 12px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    nav a {
+      color: #fff;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #00aced;
+      text-decoration: underline;
+    }
+
+    /* Sections */
+    section {
+      padding: 60px 20px;
+      max-width: 1000px;
+      margin: auto;
+      background: rgba(255,255,255,0.9);
+      border-radius: 10px;
+      margin-top: 30px;
+    }
+    h2 {
+      margin-bottom: 20px;
+      color: #111;
+      text-align: center;
+    }
+
+    /* Projects */
+    .project {
+      background: #fff;
+      padding: 20px;
+      margin-bottom: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .project:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    }
+    .project a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #007BFF;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    .project a:hover {
+      color: #0056b3;
+      text-decoration: underline;
+    }
+
+    /* Skills */
+    .skills ul {
+      list-style: none;
+      padding: 0;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+      justify-content: center;
+    }
+    .skills li {
+      background: #eee;
+      padding: 10px 20px;
+      border-radius: 20px;
+      transition: background 0.3s;
+    }
+    .skills li:hover {
+      background: #00aced;
+      color: #fff;
+    }
+
+    /* About Section */
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+    .about-container img {
+      width: 180px;
+      height: 180px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #00aced;
+    }
+    .about-text {
+      flex: 1;
+    }
+
+    /* Footer */
+    footer {
+      background: url('./me.jpg') no-repeat center center/cover;
+      color: #fff;
+      text-align: center;
+      padding: 40px 20px;
+      margin-top: 40px;
+      position: relative;
+    }
+    footer::after {
+      content: "";
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: rgba(0,0,0,0.7);
+    }
+    footer p, footer a {
+      position: relative;
+      z-index: 1;
+    }
+    footer a {
+      color: #fff;
+      margin: 0 10px;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    footer a:hover {
+      color: #00aced;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+      header h1 {
+        font-size: 2.5rem;
+      }
+      header p {
+        font-size: 1rem;
+      }
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <h1>KIMIREI MUSA 😎</h1>
+    <p>Software Engineer | Problem Solver | Code Explorer</p>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+      <h3>Hostel Management System</h3>
+      <p>A full-stack hostel allocation and management website with roles: admin, student, housekeeper.</p>
+      <p><strong>Tech:</strong> PHP, MySQL, HTML/CSS</p>
+      <a href="https://github.com/kimirei1748" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>Student Voting System</h3>
+      <p>Real-time voting system with live dashboard for institutions.</p>
+      <p><strong>Tech:</strong> PHP, MySQL, JavaScript</p>
+      <a href="https://github.com/kimirei1748" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>Java Swing Registration Form</h3>
+      <p>A desktop GUI app to register and store student records.</p>
+      <p><strong>Tech:</strong> Java (Swing), MySQL</p>
+      <a href="https://github.com/kimirei1748" target="_blank">View on GitHub</a>
+    </div>
+
+    <div class="project">
+      <h3>Rhys Merch Bookshop Plan</h3>
+      <p>A business project with a professional entrepreneurship plan.</p>
+      <p><strong>Tech:</strong> HTML, CSS</p>
+      <a href="https://github.com/kimirei1748" target="_blank">View Details</a>
+    </div>
+  </section>
+
+  <!-- Skills Section -->
+  <section id="skills" class="skills">
+    <h2>Skills</h2>
+    <ul>
+      <li>Java</li>
+      <li>PHP</li>
+      <li>MySQL</li>
+      <li>React</li>
+      <li>HTML/CSS</li>
+      <li>GitHub</li>
+      <li>VS Code</li>
+      <li>Problem Solving</li>
+    </ul>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="about-container">
+      <img src="./coder.jpg" alt="Kimirei Musa">
+      <div class="about-text">
+        <p>
+          I am Kimirei Musa, a passionate Software Engineer pursuing a BSc in Software Engineering at Zetech University.  
+          I thrive in solving problems, creating clean solutions, and exploring new technologies.  
+          My interests span software development, entrepreneurship, and innovative project design.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a href="mailto:kimx19musa@gmail.com">kimx19musa@gmail.com</a></p>
+    <p>Phone: <a href="tel:+254714532816">0714 532 816</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/musakimirei" target="_blank">linkedin.com/in/musakimirei</a></p>
+    <p>GitHub: <a href="https://github.com/kimirei1748" target="_blank">github.com/kimirei1748</a></p>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Code Sage. All Rights Reserved.</p>
+    <p>
+      <a href="mailto:kimx19musa@gmail.com">Email</a> |
+      <a href="tel:+254714532816">Call</a> |
+      <a href="https://www.linkedin.com/in/musakimirei" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/kimirei1748" target="_blank">GitHub</a>
+    </p>
+  </footer>
+</body>
+</html>
